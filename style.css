@@ -1,0 +1,63 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+}
+
+/* Card */
+.box {
+    width: 320px;
+    margin: 80px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    color: black; /* 🔥 IMPORTANT */
+}
+
+.box h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Inputs & Select */
+.box input,
+.box select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background: white;   /* 🔥 */
+    color: black;        /* 🔥 */
+}
+
+/* Button */
+.box button {
+    width: 100%;
+    padding: 10px;
+    background: darkred;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.box button:hover {
+    opacity: 0.9;
+}
+
+/* Links */
+.box a {
+    display: block;
+    text-align: center;
+    margin-top: 10px;
+    color: darkred;
+    text-decoration: none;
+}
+
+/* Error message */
+.error {
+    color: red;
+    text-align: center;
+    margin-bottom: 10px;
+}
